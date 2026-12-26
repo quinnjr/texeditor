@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "TeX Viewer"
 authors = ["joseph"]
 edition = "2021"
-rust-version = "1.77.2"
+rust-version = "1.92"
 
 [lib]
 name = "tex_viewer_lib"
