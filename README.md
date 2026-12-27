@@ -25,7 +25,7 @@ Tailwind CSS v4 and CodeMirror 6.
 | Requirement | Why | Notes |
 |---|---|---|
 | **webkit2gtk 4.1** | Tauri's Linux webview | Arch: `pacman -S webkit2gtk-4.1`. Verify with `pkg-config --modversion webkit2gtk-4.1`. |
-| **Rust** ≥ 1.77.2 | builds the backend | via `rustup` |
+| **Rust** ≥ 1.92 | builds the backend | via `rustup` |
 | **Node** ≥ 22 + **pnpm** | builds the frontend | |
 | **A TeX distribution** | optional | Not required — a [Tectonic](https://tectonic-typesetting.github.io/) engine is bundled. A system TeX is *preferred* when present, because it needs no network and carries your own packages. Arch: `pacman -S texlive-basic texlive-latex texlive-latexrecommended`. |
 
